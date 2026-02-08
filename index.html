@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio Jihan Fadhilah</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="mediaqueries.css">
+</head>
+
+<body>
+    <nav class="navbar">
+        <div class="nav-logo">Curriculum Vitae (CV)</div>
+        <div>
+            <ul class="nav-menu">
+                <li><a href="#about" class="nav-link">About</a></li>
+                <li><a href="#experience" class="nav-link">Experience</a></li>
+                <li><a href="#contact" class="nav-link">Contact</a></li>
+            </ul>
+        </div>
+    </nav>
+
+<nav id="chicken-nav">
+    <div class="nav-logo">Curriculum Vitae (CV)</div>
+    <div class="chicken-menu">
+        <div class="chicken-icon" onclick="toggleMenu()">
+            <span></span>
+            <span></span>
+            <span></span>
+        </div>
+        <ul class="menu-links">
+            <li><a href="#about" onclick="toggleMenu()">About</a></li>
+            <li><a href="#experience" onclick="toggleMenu()">Experience</a></li>
+            <li><a href="#contact" onclick="toggleMenu()">Contact</a></li>
+        </ul>
+    </div>
+</nav>
+
+    <section id="about" class="about-section">
+    <p class="about-subtitle"><b>Hello I'm</b></p>
+    <h1 class="about-title">Jihan Fadhilah</h1>
+    <div class="about-wrapper">
+        <div class="about-image">
+            <img src="./assets/jihanf.png" alt="Jihan Fadhilah">
+        </div>
+        <div class="about-content">
+            <div class="about-intro">
+                <p>
+                    I am an individual interested in Information Technology with basic programming and web development skills.
+                    I am highly motivated to learn and grow, and I am ready to face the challenges of the technology world.
+                </p>
+            </div>
+            <div class="about-cards">
+                <div class="about-card">
+                    <h3>🎀 Experience</h3>
+                    <p>Create a simple website for college assignments</p>
+                </div>
+                <div class="about-card">
+                    <h3>🎓 Education</h3>
+                    <p>Student of North Sumatra<br>Information Technology</p>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section id="experience">
+    <p class="section__text__p1">What I Can Do</p>
+    <h1 class="title">Experience</h1>
+    <div class="experience-details-container">
+        <div class="about-containers">
+            <div class="details-container">
+                <h2 class="experience-sub-title">Frontend Skills</h2>
+                <div class="article-container">
+                    <article>
+                        <h3>HTML</h3>
+                        <p>Good</p>
+                    </article>
+                    <article>
+                        <h3>CSS</h3>
+                        <p>Good</p>
+                    </article>
+                    <article>
+                        <h3>JavaScript</h3>
+                        <p>Basic</p>
+                    </article>
+                    <article>
+                        <h3>PHP</h3>
+                        <p>Basic</p>
+                    </article>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section id="contact" class="contact-section">
+    <h1 class="contact-title">Contact Me</h1>
+    <p class="contact-subtitle">Let’s work together</p>
+    <div class="contact-card">
+        <a href="mailto:jihanfadhilah@students.usu.ac.com" class="contact-item">
+            <img src="./assets/email.png" alt="Email">
+            <span>jihanfadhilah@students.usu.ac.id</span>
+        </a>
+        <a href="https://github.com/jfadhilah" target="_blank" class="contact-item">
+            <img src="./assets/github.png" alt="GitHub">
+            <span>GitHub</span>
+        </a>
+        <a href="https://www.instagram.com/jfadhilaahh?igsh=MWRrYmZ4Y3VpZnhhZA%3D%3D&utm_source=qrh" target="_blank" class="contact-item">
+            <img src="./assets/instagram.png" alt="Instagram">
+            <span>Instagram</span>
+        </a>
+    </div>
+</section>
+
+<footer class="footer">
+    <div class="footer-content">
+        <ul class="footer-links">
+            <li><a href="#about">About</a></li>
+            <li><a href="#experience">Experience</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+        <p class="footer-copy">
+            © 2026 Jihan Fadhilah. All rights reserved.
+        </p>
+    </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>

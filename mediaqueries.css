@@ -1,0 +1,58 @@
+@media screen and (max-width: 1400px) {
+    #profile {
+        height: 83vh;
+        margin-bottom: 6rem;
+    }
+    .about-containers {
+        flex-wrap: wrap;
+    }
+    #contact,
+    #project {
+        height: fit-content;
+    }
+}
+
+@media (max-width: 768px) {
+    .about-section {
+        padding: 4rem 2rem;
+    }
+
+    .about-wrapper {
+        flex-direction: column;
+        text-align: center;
+    }
+    .nav-menu {
+        display: none;
+    }
+
+    .nav-toggle {
+        display: flex;
+    }
+
+    .navbar {
+        display: none;
+        padding: 0 2rem;
+    }
+
+    #chicken-nav {
+        display: flex;
+    }
+    .about-section {
+        padding: 4rem 2rem;
+    }
+
+    .about-wrapper {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .about-cards {
+        flex-direction: column;
+    }
+    .contact-section {
+        padding: 4rem 2rem;
+    }
+    .details-container {
+        width: 100%;
+    }
+}
